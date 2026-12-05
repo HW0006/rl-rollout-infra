@@ -100,3 +100,7 @@ and throughput.
   reward signal already being computed.
 - Replace Docker with a faster-starting sandbox (e.g. a pre-warmed container
   pool) and measure the throughput difference.
+
+## License
+
+MIT © 2026 Han Yu (Heidi) Wang. First published Nov 24, 2026; license added Dec 5, 2026.
